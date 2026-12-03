@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Field Finder",
+  "version": "1.0.0",
+  "description": "Paste Salesforce field API names, then search and copy them instantly.",
+  "permissions": ["storage"],
+  "action": { "default_title": "Field Finder" },
+  "background": { "service_worker": "sw.js" },
+  "icons": { "128": "icon128.png" }
+}

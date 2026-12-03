@@ -1,0 +1,26 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Field Finder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Field Finder</h1>
+    <p class="hint">Paste one API name per line. Stored locally on this device only.</p>
+    <textarea id="input" rows="8" spellcheck="false" placeholder="Routing_Decision__c&#10;Station_ID__c&#10;Contains_PHI__c"></textarea>
+    <div class="bar">
+      <button id="save" class="primary">Save list</button>
+      <button id="clear">Clear</button>
+      <span id="count" class="count"></span>
+    </div>
+  </header>
+  <main>
+    <input id="filter" type="search" placeholder="Filter fields..." autocomplete="off">
+    <ul id="results"></ul>
+    <p id="empty" class="empty" hidden>Nothing yet. Paste a list and save.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
